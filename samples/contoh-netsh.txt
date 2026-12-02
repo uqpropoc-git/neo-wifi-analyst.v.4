@@ -1,0 +1,28 @@
+Interface name : Wi-Fi
+There are 2 networks currently visible.
+
+SSID 1 : CONTOH-Kantor
+    Network type            : Infrastructure
+    Authentication          : WPA2-Personal
+    Encryption              : CCMP
+    BSSID 1                 : 02:00:5e:aa:00:01
+         Signal             : 88%
+         Radio type         : 802.11n
+         Band               : 2.4 GHz
+         Channel            : 6
+         Basic rates (Mbps) : 1 2 5.5 11
+         Other rates (Mbps) : 6 9 12 18 24 36 48 54
+    BSSID 2                 : 02:00:5e:aa:00:02
+         Signal             : 72%
+         Radio type         : 802.11ac
+         Band               : 5 GHz
+         Channel            : 44
+
+SSID 2 : CONTOH-Tamu
+    Network type            : Infrastructure
+    Authentication          : Open
+    Encryption              : None
+    BSSID 1                 : 02:00:5e:aa:00:03
+         Signal             : 40%
+         Radio type         : 802.11n
+         Channel            : 11

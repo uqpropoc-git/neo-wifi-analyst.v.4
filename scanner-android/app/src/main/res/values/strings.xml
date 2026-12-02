@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEO WiFi Scanner</string>
+    <!-- GANTI dengan alamat GitHub Pages Anda, harus https dan diakhiri garis miring. -->
+    <string name="app_url">https://USERNAME.github.io/neo-wifi-analyst/</string>
+</resources>

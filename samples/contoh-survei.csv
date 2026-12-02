@@ -1,0 +1,4 @@
+ssid,bssid,rssi,channel,band,width,security
+CONTOH-Kantor,02:00:5E:AA:00:01,-47,1,2.4,20,WPA2-Personal
+CONTOH-Kantor,02:00:5E:AA:00:02,-55,36,5,80,WPA3-Personal
+CONTOH-Tamu,02:00:5E:AA:00:03,-71,11,2.4,20,Open
